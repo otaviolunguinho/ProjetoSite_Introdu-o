@@ -17,13 +17,13 @@
             <h1>Marcar trilha</h1>
 
             <div class="campo">
-            <label for="agenda-nome">Nome Completo:</label>
-            <input type="text" id="agenda-nome" name="nome" placeholder="Digite seu nome" required>
+                <label for="agenda-nome">Nome Completo:</label>
+                <input type="text" id="agenda-nome" name="nome" placeholder="Digite seu nome" required>
             </div>
 
             <div class="campo">
-            <label for="agenda-email">Email:</label>
-            <input type="email" id="agenda-nome" name="email" placeholder="Digite seu email" required>
+                <label for="agenda-email">Email:</label>
+                <input type="email" id="agenda-nome" name="email" placeholder="Digite seu email" required>
             </div>
 
             <div class="campo">
@@ -37,18 +37,25 @@
             </div>
 
             <div class="campo">
-            <label for="agenda-data">Data:</label>
-            <input type="date" id="agenda-data" name="data" required>
+                <label for="agenda-data">Data:</label>
+                <input type="date" id="agenda-data" name="data" required>
             </div>
 
             <div class="campo">
-            <label for="agenda-pessoas">Número de pessoas:</label>
-            <input type="number" id="agenda-pessoas" required>
+                <label for="agenda-pessoas">Número de pessoas:</label>
+                <input type="number" id="agenda-pessoas" required>
+            </div>
+
+            <div class="campo">
+                <label for="agenda-cep">CEP:</label>
+                <input type="text" id="agenda-cep" name="cep" maxlength="9" placeholder="Digite seu CEP (ex: 58800-000)" required>
             </div>
 
             <button type="submit">Agendar trilha</button>
             <p id="aviso-agenda"></p>
         </form>
+
+    
 
         <div class="passaporte" id="passaporte">
                 <h2>🥾 Passaporte do Trilheiro</h2>
@@ -58,6 +65,7 @@
                 <p id="pass-dias"></p>
                 <p id="pass-dica"></p>
         </div>
+        
 
     </main>
     <script src="agendamento.js"></script>
