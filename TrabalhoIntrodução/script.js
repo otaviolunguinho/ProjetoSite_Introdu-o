@@ -53,3 +53,19 @@ contar("num-pessoas", 1534, 15);
 contar("num-trilhas", 32, 550);
 contar("num-cadeiras", 70, 320);
 contar("num-voluntarios", 1083, 25);
+
+
+
+
+// Mapa
+const mapa = L.map("mapa", { scrollWheelZoom: false }).setView([-6.7594, -38.2312], 15);
+
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: "&copy; OpenStreetMap"
+}).addTo(mapa);
+
+L.marker([-6.7594, -38.2312])
+  .addTo(mapa)
+  .bindPopup("<b>Pé na Trilha</b><br>Rua Jósefa Casemiro de Almeida, 150 - Sousa-PB")
+  .openPopup();

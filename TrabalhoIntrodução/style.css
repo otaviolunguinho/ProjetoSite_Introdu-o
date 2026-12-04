@@ -574,6 +574,17 @@ body{
 .card-contatos1:hover, .card-contatos2:hover, .card-contatos3:hover{
     transform: scale(1.10);
 }
+
+
+
+.mapa{
+    height: 400px;
+    max-width: 1200px;
+    margin: 50px auto 0 auto;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px rgba(2, 2, 2, 0.541);
+    z-index: 0;
+}
 /* Seção do Contatos*/
 
 
